@@ -1,0 +1,4 @@
+import PageHero from '../components/PageHero'
+import SectionHeading from '../components/SectionHeading'
+const labels=['Classroom Learning','School Celebration','Creative Activities','Sports & Movement','Student Projects','Campus Moments','Community Event','Young Achievers','Learning Together']
+export default function Gallery(){return <><PageHero eyebrow="Gallery" title="Moments of learning, creativity and joy" text="Replace these placeholders with authentic photographs from classrooms, celebrations, activities and campus life."/><section className="section"><div className="container"><SectionHeading center eyebrow="School life" title="A glimpse into our community"/><div className="gallery-grid">{labels.map((x,i)=><figure key={x} className={`gallery-${i+1}`}><div><span>Photo {i+1}</span></div><figcaption>{x}</figcaption></figure>)}</div></div></section></>}
